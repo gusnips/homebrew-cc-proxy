@@ -1,28 +1,28 @@
 class CcProxy < Formula
   desc "Anthropic-compatible proxy for Claude Code provider backends"
   homepage "https://github.com/gusnips/cc-proxy"
-  version "0.4.29"
+  version "0.4.30"
   license "MIT"
 
   # sha256 values are taken from the published GitHub Release assets
   # (cc-proxy-<platform>.sha256) every time `version` is bumped.
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/gusnips/cc-proxy/releases/download/v0.4.29/cc-proxy-darwin-arm64.tar.gz"
-      sha256 "8777590597fb53060c36a40be0cda9a853c85011c0ec017ce08459e2d47530f0"
+      url "https://github.com/gusnips/cc-proxy/releases/download/v0.4.30/cc-proxy-darwin-arm64.tar.gz"
+      sha256 "245de74a4ffa469fd6de514d2e78219c7c5389549ec995d387804bc40238f36a"
     else
-      url "https://github.com/gusnips/cc-proxy/releases/download/v0.4.29/cc-proxy-darwin-amd64.tar.gz"
-      sha256 "10a27d69c7cc5604763a2f44dc514ea96d814e9ca91f68bb36ca141a31757cd8"
+      url "https://github.com/gusnips/cc-proxy/releases/download/v0.4.30/cc-proxy-darwin-amd64.tar.gz"
+      sha256 "72388e8fe4600fcbc6e240b7e543fac85d60ad79d2c89f2b5aef54deaefc73ac"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/gusnips/cc-proxy/releases/download/v0.4.29/cc-proxy-linux-arm64.tar.gz"
-      sha256 "5df8fb87e0dcfbc360b5fbad5c44399d5009d4c1cf22779c6982b1be2f979e6d"
+      url "https://github.com/gusnips/cc-proxy/releases/download/v0.4.30/cc-proxy-linux-arm64.tar.gz"
+      sha256 "291d9a8934b92bcca714ccb479aba5a663baf6ddb1a939f8225a554d9153848a"
     else
-      url "https://github.com/gusnips/cc-proxy/releases/download/v0.4.29/cc-proxy-linux-amd64.tar.gz"
-      sha256 "6dcd1f696bb970e74f62e132a17dda237896dbd102450d2e656ff15828d2ed36"
+      url "https://github.com/gusnips/cc-proxy/releases/download/v0.4.30/cc-proxy-linux-amd64.tar.gz"
+      sha256 "09c053aa50fa4bb422cd49ae3997a08d2062a9d47814221eae984f517743b149"
     end
   end
 
